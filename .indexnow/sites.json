@@ -1,0 +1,15 @@
+{
+  "project": "yerevan-f",
+  "sites": [
+    {
+      "host": "1winarmenia.online",
+      "projectId": "prj_qVJUvdPOOY8MDoYHFIiCB5pruNQd",
+      "key": "45c8f06783ba44a1ac22fd97e67842e1",
+      "keyLocation": "https://1winarmenia.online/45c8f06783ba44a1ac22fd97e67842e1.txt",
+      "markerUrl": "https://1winarmenia.online/indexnow-deployment.json",
+      "fallbackUrls": [
+        "https://1winarmenia.online/"
+      ]
+    }
+  ]
+}
